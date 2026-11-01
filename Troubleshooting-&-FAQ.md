@@ -10,7 +10,7 @@ Place `yt-dlp.exe` in `Binaries/` or set `YTDLP_PATH`. No yt-dlp, no download â€
 
 ## Installer flagged as corrupted / blocked
 
-Place the .exe file inside a compressed archive, then run the installer directly from the archive without extracting it.(see [Installation](Installation)). Always keep the official release source.
+Place the .exe file inside a compressed archive, then run the installer directly from the archive without extracting it (see [Installation](Installation)). Always keep the official release source.
 
 ## Port 5000 already in use
 
